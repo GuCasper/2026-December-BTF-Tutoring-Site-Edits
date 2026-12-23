@@ -1,0 +1,26 @@
+Mirrored from: http://btftutoring.ca/
+Files downloaded: 21
+Errors: 0
+
+Downloaded files:
+- sitemap.xml	200	application/xml	1137	http://btftutoring.ca/sitemap.xml
+- index.html	200	text/html	19799	http://btftutoring.ca/
+- math-tutoring.html	200	text/html	4061	http://btftutoring.ca/math-tutoring.html
+- math-university-readiness.html	200	text/html	7326	http://btftutoring.ca/math-university-readiness.html
+- english-university-readiness.html	200	text/html	7385	http://btftutoring.ca/english-university-readiness.html
+- math-contest-prep.html	200	text/html	3981	http://btftutoring.ca/math-contest-prep.html
+- olsat-prep.html	200	text/html	3971	http://btftutoring.ca/olsat-prep.html
+- bridge-coaching.html	200	text/html	3989	http://btftutoring.ca/bridge-coaching.html
+- casper.html	200	text/html	9392	http://btftutoring.ca/casper.html
+- success-story.html	200	text/html	7702	http://btftutoring.ca/success-story.html
+- llms.txt	200	text/plain	2113	http://btftutoring.ca/llms.txt
+- robots.txt	200	text/plain	443	http://btftutoring.ca/robots.txt
+- bridge-the-future-logo.jpg	200	image/jpeg	66992	http://btftutoring.ca/bridge-the-future-logo.jpg
+- styles.css	200	text/css	17947	http://btftutoring.ca/styles.css
+- index.html	200	text/html	19799	http://btftutoring.ca/index.html
+- bridge-the-future-logo-transparent.png	200	image/png	336989	http://btftutoring.ca/bridge-the-future-logo-transparent.png
+- summer-company-logo.png	200	image/png	45196	http://btftutoring.ca/summer-company-logo.png
+- casper-cayley-school-champion.png	200	image/png	2067365	http://btftutoring.ca/casper-cayley-school-champion.png
+- muxin-gu-math-kangaroo-medal.jpg	200	image/jpeg	170961	http://btftutoring.ca/muxin-gu-math-kangaroo-medal.jpg
+- casper-profile-photo.png	200	image/png	931511	http://btftutoring.ca/casper-profile-photo.png
+- casper-world-youth-2025.png	200	image/png	331929	http://btftutoring.ca/casper-world-youth-2025.png

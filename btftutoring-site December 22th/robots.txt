@@ -1,0 +1,32 @@
+# Public content is available to search and AI crawlers, including
+# Googlebot, Bingbot, OAI-SearchBot and PerplexityBot under the shared * group.
+# Keep one shared group so specific bot rules do not bypass the exclusions.
+# Private application data, API endpoints and development files are excluded.
+User-agent: *
+Allow: /
+Disallow: /minibridge-data/
+Disallow: /minibridge-room-api.php
+Disallow: /minibridge-config.php
+Disallow: /minibridge-chat/
+Disallow: /minibridge-chat-store.php
+Disallow: /minibridge-player-api.php
+Disallow: /minibridge-player-store.php
+Disallow: /minibridge-play-store.php
+Disallow: /minibridge-history-api.php
+Disallow: /minibridge-history.php
+Disallow: /minibridge-championship.php
+Disallow: /minibridge-ben.php
+Disallow: /minibridge-bridge-engine.php
+Disallow: /minibridge-ben-config.php
+Disallow: /ben-service/
+Disallow: /.tools/
+Disallow: /tests/
+Disallow: /dds-service/
+Disallow: /vendor/
+Disallow: /.git/
+Disallow: /.codex/
+Disallow: /.agents/
+Disallow: /.aws/
+Disallow: /_mirror_manifest.txt
+
+Sitemap: https://btftutoring.ca/sitemap.xml

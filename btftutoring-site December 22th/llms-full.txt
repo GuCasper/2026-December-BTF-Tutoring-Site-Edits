@@ -1,0 +1,174 @@
+# Bridge the Future Tutoring: Public Site Reference
+
+> A supplementary factual reference for the public website: tutoring services, bridge coaching, bridge tools, MiniBridge practice, championship hand records, and achievement pages.
+
+Canonical website: https://btftutoring.ca/
+Short directory: https://btftutoring.ca/llms.txt
+Public page sitemap: https://btftutoring.ca/sitemap.xml
+Email: btftutoring@gmail.com
+
+Math and English tutoring costs CAD 35 per hour online or CAD 40 per hour in-home. The first 30-minute parent consultation is free. See https://btftutoring.ca/#rates for current pricing.
+Instagram: https://www.instagram.com/bridge_the_future/
+
+## Organization and service area
+
+Bridge the Future Tutoring is a tutoring service founded by Casper Gu, a Barrie student tutor and youth bridge coach. The website identifies the service as an Ontario Funded Summer Company 2026 participant, supported by the Province of Ontario. Its stated service area includes North Barrie, Barrie, Midhurst, and Oro-Medonte, Ontario.
+
+The public home page offers a free 30-minute parent consultation and directs enquiries to btftutoring@gmail.com. Service descriptions emphasize individual attention, guided practice, confidence, and clear communication.
+
+Home: https://btftutoring.ca/
+
+## Math tutoring
+
+### Grade 1–11 Math Tutoring
+
+URL: https://btftutoring.ca/math-tutoring.html
+
+Ontario Math Curriculum support for students who need to catch up, prepare for summer school, rebuild confidence, or preview upcoming material. Lessons cover concepts, homework-style practice, guided examples, test preparation, summer school support, and pre-learning.
+
+### Math Tutoring for University Readiness
+
+URL: https://btftutoring.ca/math-university-readiness.html
+
+Support for math foundations, stronger academic habits, senior course readiness, and future university-facing choices. The page describes repairing weak foundations, organizing work, checking answers, and preparing ahead of upcoming units for students in Barrie, Midhurst, and Oro-Medonte.
+
+### Math Contest Preparation
+
+URL: https://btftutoring.ca/math-contest-prep.html
+
+Preparation for AMC 8, Gauss, Pascal, Cayley, and similar contests. Lessons cover past-paper style practice, common contest patterns, elimination strategies, diagrams, number sense, and step-by-step reasoning.
+
+### OLSAT Preparation
+
+URL: https://btftutoring.ca/olsat-prep.html
+
+Reasoning and question familiarization for gifted-screening contexts, including students preparing for SCDSB screening. Lessons include pattern recognition, verbal and non-verbal reasoning, careful reading, and calm test-taking habits.
+
+## English tutoring
+
+URL: https://btftutoring.ca/english-university-readiness.html
+
+English Tutoring for University Readiness focuses on reading comprehension, writing, essays, grammar, vocabulary, revision, and clear academic communication. The page describes using evidence, understanding tone, planning thesis statements and paragraphs, and explaining goals and achievements clearly.
+
+## Youth bridge coaching
+
+URL: https://btftutoring.ca/bridge-coaching.html
+
+Bridge coaching is available for beginners and competitive students. Topics include bridge fundamentals, SAYC, 2/1, bidding judgement, declarer play, defense, board analysis, partnership communication, and post-game review. Casper Gu's competitive bridge experience is described on the coaching, founder, and achievement pages.
+
+## Bridge Tools
+
+URL: https://btftutoring.ca/bridge-converter.html
+
+The Bridge Tools page contains four public tools or collections:
+
+- A world championship hand-record library organized by event, location, and year.
+- [Suit combination probability quiz](https://btftutoring.ca/bridge-converter.html#suit-combination-testing): Choose a line of play for a trick target, check the probability and retry.
+- A browser-based converter between BBO LIN and IntoBridge-ready PBN records, with LIN → PBN, PBN → LIN, and Auto Detect modes.
+- A championship training-board generator with selectable board count and World Class, Expert, or Fun training levels. Generated sets can be downloaded in LIN or PDF format. Selection and 30-day repeat history are kept in the same local browser.
+
+The converter and training-set generation run in the browser. Championship collection pages provide their own event-specific downloads; their available download formats are listed below.
+
+## MiniBridge (WBF Standard)
+
+Public entry: https://btftutoring.ca/bridge-practice.html
+
+The practice lobby offers five live tables. Tables 1–4 provide shared MiniBridge play. Table 1 has basic robots. Table 2 runs a PHP adaptation of the MIT-licensed BasicCardPlayer strategy from Kingston Duffie's bridge-engine project (https://github.com/kduffie/bridge-engine), using only the playing hand and public current trick. This practice robot plays second hand low, third hand high when necessary, and fourth hand economically. It needs no separate hosted engine; BEN files are retained for possible future use but are not the Table 2 runtime. Tables 3–4 support configurable DDS robots. Table 5 provides dedicated declarer training against three DDS robots. Under each table, North, East, South, and West show the current player names; available positions are marked Open. Table names and game status update while the lobby is visible.
+
+### Joining and watching
+
+A visitor can choose a waiting table, enter a player name, and sit in an available position. When all four positions are occupied, a five-second countdown appears in the center of the table before the deal begins. If a position becomes empty before the deal, the countdown is cancelled.
+
+Once a board is underway, visitors can enter in spectator mode and see all four hands. Spectator hands are read-only. Players already seated at a table can resume their own seat. Live table links come from the lobby; the lobby is the canonical public entry, while table URLs and room state are dynamic application views.
+
+Table 9 is the private PBN replay table at https://btftutoring.ca/minibridge-replay.html. Completed boards at Tables 1–5 can be downloaded as PBN files containing the original deal, contract, result, and exact card sequence. Importing that file at Table 9 enables Start, Previous card, Next card, and End controls.
+
+### WBF MiniBridge flow
+
+At Tables 1–4, the partnership with the higher combined high-card-point total declares. The player with the higher individual HCP total in that partnership chooses the contract. A 20–20 partnership HCP split is redealt. The table then follows the contract selection, opening lead, dummy, and play phases.
+
+The presentation uses white cards with large ranks and suit symbols, horizontal hands at the top and bottom, and suit-grouped rows on the left and right. This is an online MiniBridge practice tool, described by the website as MiniBridge (WBF Standard).
+
+Table 5 uses DDS optimal analysis to choose the declaring side and declarer, then moves the human to that seat. This is a special training mode, distinct from standard high-card-point declarer selection.
+
+### Completed-board results
+
+At the end of a board, the center of the table shows whether the contract was made, made with overtricks, or defeated, followed by the actual trick count and required tricks. Board results show North, East, South, and West trick totals and signed NS/EW scores.
+
+DDS optimal analysis shows the best trick totals for each seat in clubs, diamonds, hearts, spades, and no trump, compares the played contract with the DDS result, and displays par scores and contracts. DDS analysis describes play with all four hands known; it is distinct from the board's actual result.
+
+## WBF U14 MiniBridge Championships — December 2026
+
+Results and lesson: https://btftutoring.ca/wbf-u14-minibridge-championships-2026.html
+WBF bulletin: https://btftutoring.ca/wbf-u14-dec-2026.pdf
+Practice: https://btftutoring.ca/bridge-practice.html
+
+Casper Gu taught the post-tournament lesson on 12 December 2026. The WBF bulletin thanks him on page 2 and profiles him on page 4, noting two terms as non-playing captain of Canada's U14 MiniBridge team. Annie Zhang and Zachariah Willie placed first East-West for Canada (page 3).
+
+Suggested practice: learn points and following suit at Table 1, progress to the bridge-engine practice robot at Table 2, play with a partner or DDS robots at Tables 3–4, practise declarer play at Table 5, and review saved PBN boards at Table 9. DDS analysis assumes all four hands are known and does not predict a human tournament result.
+
+## Championship hand-record collections
+
+The six public collections are linked from Bridge Tools. Each collection is organized into sessions or rounds and supplies its own downloads.
+
+### 2024 Wroclaw
+
+URL: https://btftutoring.ca/2024-wroclaw-hand-records.html
+
+8th World Youth Transnational Championships. The collection contains 22 rounds and 296 boards, organized across U21 Teams, Teams Final, and Pairs sessions. Available formats: LIN and PDF.
+
+### 2024 Buenos Aires
+
+URL: https://btftutoring.ca/2024-buenos-aires-hand-records.html
+
+16th World Bridge Games. The collection contains 39 rounds and 620 boards, organized from qualification through the Phase of 16, Quarterfinal, Semifinal, and Final. Available formats: LIN and PDF.
+
+### 2025 Salsomaggiore Terme
+
+URL: https://btftutoring.ca/2025-salsomaggiore-hand-records.html
+
+19th World Youth Teams Championships. The collection contains 31 rounds and 320 boards, organized by day from qualification through the knockout rounds. Available formats: LIN and PDF.
+
+### 2025 Herning
+
+URL: https://btftutoring.ca/2025-herning-hand-records.html
+
+47th World Bridge Teams Championships. The collection contains 47 rounds and 658 boards, organized as Qualification, Quarter Final, Semi Final, and Final. Available formats: LIN and PDF.
+
+### 2026 Hefei
+
+URL: https://btftutoring.ca/2026-hefei-hand-records.html
+
+9th World Youth Transnational Championships. The collection contains 24 rounds and 307 boards. Days 1–3 contain Team Match sessions; Days 4–6 contain Pair Game sessions. Available formats: LIN and PDF.
+
+### 2026 Katowice
+
+URL: https://btftutoring.ca/2026-katowice-hand-records.html
+
+World Bridge Series 2026. The collection contains 80 rounds and 1,164 boards, organized across 15 days with team and pair events. Available formats: LIN and PDF.
+
+## Casper Gu and achievement pages
+
+### About Casper Gu
+
+URL: https://btftutoring.ca/casper.html
+
+Casper Gu is the founder of Bridge the Future Tutoring, a Barrie student tutor, and a youth bridge coach. The page describes his math results and participation with Team Canada at the 2025 World Youth Teams Championships, alongside his 2026 Youth NABC title.
+
+### 2026 Youth NABC Championship
+
+URL: https://btftutoring.ca/nabc-youth-swiss-champion.html
+
+The website reports that Casper Gu, Nina Ke, Rudy Cheng, and Wilson Hall won the Youth NABC National Youth Swiss Teams on July 18, 2026. The achievement page links to the official ACBL listing, where the event is named National Youth Open Swiss, and Canadian Bridge Federation coverage of the all-Canadian team. The listed team score is 73.05.
+
+Sources linked by the achievement page:
+
+- ACBL results: https://web2.acbl.org/tournaments/Results/NABC/NABC262.HTM
+- Canadian Bridge Federation: https://cbf.ca/congratulations-to-our-canadian-juniors/
+- A supplied image of the July 19, 2026 NABC Bulletin report.
+
+### Student Success Story
+
+URL: https://btftutoring.ca/success-story.html
+
+The website's first student success story features Muxin Gu, who earned a medal and placed 15th nationally in the 2026 Math Kangaroo Contest Grade 3/4 division. The page discusses careful reading, pattern recognition, problem solving, and confidence during contest preparation.

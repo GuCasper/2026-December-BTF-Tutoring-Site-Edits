@@ -1,0 +1,2 @@
+[2026-10-04 14:29:18 -04:00] NORTH | muxin: west is not playing anything
+[2026-10-04 14:29:39 -04:00] SOUTH | Arric: you have to play first
