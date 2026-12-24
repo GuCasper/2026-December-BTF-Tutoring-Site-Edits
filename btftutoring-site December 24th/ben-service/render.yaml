@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: btf-minibridge-ben
+    runtime: docker
+    region: ohio
+    plan: 1c-2g
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: false
+    healthCheckPath: /health
+    envVars:
+      - key: BEN_API_TOKEN
+        generateValue: true
+      - key: PORT
+        value: "10000"
