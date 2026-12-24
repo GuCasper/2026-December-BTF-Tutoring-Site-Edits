@@ -1,0 +1,35 @@
+[Event "Bridge the Future MiniBridge"]
+[Site "btftutoring.ca"]
+[Date "2026.10.04"]
+[Time "20:37:27 -04:00"]
+[Board "1"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "N:J6.T752.A.A97542 KT75.Q96.JT76.J3 AQ982.KJ8.K832.6 43.A43.Q954.KQT8"]
+[Declarer "S"]
+[Contract "4S"]
+[Result "8"]
+[MiniBridgeTable "TABLE-5"]
+[MiniBridgePhase "complete"]
+[MiniBridgeSeats "WNESNESWNESWSWNENESWSWNENESWSWNEESWNWNESESWNESWNSWNE"]
+[North "Robot"]
+[East "Robot"]
+[South "Muxin"]
+[West "Robot"]
+[MiniBridgeCards "C8 CA C3 C6 DA D7 D2 D5 C9 CJ S2 CT DK D4 S6 D6 C2 H6 S8 CK D3 DQ SJ DJ C4 S7 S9 CQ HJ H4 H2 HQ H9 HK HA H5 H3 HT ST H8 DT D8 D9 H7 S5 SA S4 C5 SQ S3 C7 SK"]
+
+[Play "W"]
+C8 CA C3 C6
+D5 DA D7 D2
+CT C9 CJ S2
+D4 S6 D6 DK
+CK C2 H6 S8
+DQ SJ DJ D3
+CQ C4 S7 S9
+H4 H2 HQ HJ
+HA H5 H9 HK
+H3 HT ST H8
+D9 H7 DT D8
+S4 C5 S5 SA
+S3 C7 SK SQ
+*
