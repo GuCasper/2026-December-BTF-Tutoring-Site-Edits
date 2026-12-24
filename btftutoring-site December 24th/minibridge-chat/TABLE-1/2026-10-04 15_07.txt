@@ -1,3 +1,0 @@
-[2026-10-04 15:07:07 -04:00] NORTH | muxin: secret
-[2026-10-04 15:07:19 -04:00] NORTH | muxin: just kidding
-[2026-10-04 15:07:36 -04:00] NORTH | muxin: right click

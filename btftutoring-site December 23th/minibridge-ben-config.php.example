@@ -1,8 +1,0 @@
-<?php
-// Copy to minibridge-ben-config.php on the PHP host after BEN passes live checks.
-// Keep the populated file private. This configuration is independent of DDS.
-return [
-  'url' => 'https://YOUR-BEN-SERVICE.onrender.com/solve',
-  'token' => 'REPLACE-WITH-THE-SAME-BEN_API_TOKEN-AS-RENDER',
-  'timeout_ms' => 5000,
-];
