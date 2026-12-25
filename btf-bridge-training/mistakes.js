@@ -155,7 +155,7 @@ function recordPanel(root,x){
   note.textContent=decision?'Your decision · '+seats[order[pos]]+' to play':showLast?seats[order[win]]+' wins with '+card(cards[win])+(ended?(mode==='actual'?' · Board complete':' · Example ends'):''):seats[order[pos]]+' to play';
   progress.max=cards.length;progress.value=pos;counter.textContent=pos+' / '+cards.length;
   back.disabled=prevTrick.disabled=!pos;next.disabled=nextTrick.disabled=ended;
-  legend.textContent=x.quiz?'Green shows the best play. Orange marks your original card.':(mode==='actual'?'Actual play':'DDS example after '+card(cards[i]))+(i<0?'':' · Played '+card(seq[i])+' (orange)'+(best?' · Try '+card(best)+' (green)':''));
+  legend.textContent=x.quiz?(lines?'Green shows the best play. Orange marks your original card.':'Original hand · Orange marks your original play. Use Start to watch from the first trick.'):(mode==='actual'?'Actual play':'DDS example after '+card(cards[i]))+(i<0?'':' · Played '+card(seq[i])+' (orange)'+(best?' · Try '+card(best)+' (green)':''));
   if(ended||(decision&&forward))stop();
  }
  function advance(){

@@ -7,11 +7,11 @@ const piece=(tag,cls,text='')=>{const el=document.createElement(tag);el.classNam
 const red=c=>'HD'.includes(c[0])?' red':'';
 const side=s=>compass.indexOf(s)%2;
 const hints={
- 'Opening lead':'Which suit could help your side win tricks later?',
- 'Later lead':'Count the tricks you can win now. Which suit could win you more later?',
- 'Following suit':'Who is winning so far? Can you play a smaller card and save your big one?',
- 'Ruff':'Is your side already winning? Check if you really need to play a trump.',
- 'Discard':'Which card might win a trick later? Keep it and throw away a card you can spare.'
+ 'Opening lead':'Which suit could help your team win tricks later?',
+ 'Later lead':'Count your sure tricks. Which suit could give you one more?',
+ 'Following suit':'Who is winning this trick? Can you save your high card for later?',
+ 'Ruff':'Is your team winning this trick already? Do you need to use a trump?',
+ 'Discard':'Which card might win later? Keep it. Which card can you let go?'
 };
 let daily,day,records,question,board,pos,busy=false,selected='';
 async function api(payload){
@@ -149,25 +149,28 @@ function explain(example){
  if(first.winner!==other.winner)return face(best)+' lets '+names[compass[first.winner]]+' lead next. '+text;
  return 'The difference shows up later. '+text;
 }
+function openReplay(example){
+ const root=$('notebook');root.replaceChildren();
+ $('movieTitle').textContent='Trick '+(1+Math.floor(question.i/4))+(example?.best?' · Watch '+face(example.best):' · Original hand');
+ $('movie').showModal();
+ stopReplay=window.quizReplay(root,{b:board,i:question.i,best:example?.best,lines:example?.lines,quiz:true});
+ $('movie').scrollTop=0;
+}
+$('original').onclick=()=>openReplay(null);
 function prepareLesson(card){
  teacher?.terminate();
- const w=teacher=new Worker('mistakes-worker.js?v=coach2',{type:'module'});
+ const w=teacher=new Worker('mistakes-worker.js?v=junior3',{type:'module'});
  const watch=$('watch');
- watch.disabled=true;watch.textContent='Preparing replay…';
+ watch.hidden=false;watch.disabled=true;watch.textContent='Preparing replay…';
  $('why').textContent='Compare who wins the next trick and who gets to lead after that.';
  function display(example){
   if(w!==teacher)return;
   w.terminate();
   if(example?.lines)$('why').textContent=explain(example);
   else $('why').textContent='The best line could not be loaded. You can still review the original trick.';
-  watch.disabled=false;watch.textContent=example?.lines?'See what happens':'Review original trick';
-  watch.onclick=()=>{
-   const root=$('notebook');root.replaceChildren();
-   $('movieTitle').textContent='Trick '+(1+Math.floor(question.i/4))+(example?.best?' · Watch '+face(example.best):' · Original play');
-   $('movie').showModal();
-   stopReplay=window.quizReplay(root,{b:board,i:question.i,best:example?.best,lines:example?.lines,quiz:true});
-   $('movie').scrollTop=0;
-  };
+  watch.hidden=!example?.lines;
+  watch.disabled=false;watch.textContent='See what happens';
+  watch.onclick=()=>openReplay(example);
  }
  w.onmessage=e=>display(e.data);w.onerror=()=>display(null);
  w.postMessage({lesson:{b:board,q:question,choice:card}});
@@ -192,7 +195,7 @@ async function answer(card){
   $('feedback').hidden=false;$('controls').hidden=$('hint').hidden=$('tip').hidden=true;
   $('next').textContent=daily.answers.length===daily.questions.length?'See results →':'Next question →';
   document.querySelectorAll('.options button').forEach(b=>b.classList.toggle('picked',b.dataset.card===card));
-  $('remember').textContent='Remember · '+hints[topic(question)];
+  $('remember').textContent='Hint · '+hints[topic(question)];
   prepareLesson(card);
   $('next').focus();
  }catch(e){fail(e)}

@@ -58,3 +58,9 @@ footer{margin:16px auto;color:#51636a;font-size:13px;text-align:center;max-width
 #week{background:#e4f5ea;padding:12px;color:#064f43;font-weight:700;border-radius:10px}
 #answers .partial{color:#805114}
 @media(max-width:500px){#movie{padding:6px}#movie #notebook{padding:3px}#movie .actions{top:-6px}#feedback button{flex:auto}}
+
+#lesson h2{font-size:1.05rem;margin:14px 0 4px}
+#feedback #original{background:white;border:1px solid #07584b;color:#07584b}
+#feedback #next{margin-left:auto}
+#remember{background:#eff6f1;padding:9px 12px;border-radius:8px}
+@media(max-width:560px){#feedback .actions button{width:100%}}
